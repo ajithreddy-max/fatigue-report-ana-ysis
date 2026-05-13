@@ -1,0 +1,97 @@
+{
+  "ramya123@gmail.com": {
+    "name": "ramya",
+    "email": "ramya123@gmail.com",
+    "password": "scrypt:32768:8:1$DL13pzVS7rDbxLI8$19a9a322ee2330ee1bed6e2929c1d295a5c7813b0cf4778284f453571f00cbd4744b2ead1009c7cb78df42823dae1273dd1e92c45aead0b9a77034590fb99835"
+  },
+  "test@example.com": {
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "scrypt:32768:8:1$uxUFl9dpeUOfjNgr$1697923e968c0b84226f2172404e0086db69498139f4e7e168e7c0d517f440f534c94a650c55875c3eedf08ec48fe229a9d2d18b62fbb2e6aa87b944a2724c18"
+  },
+  "aadya123@gmail.com": {
+    "name": "aadya",
+    "email": "aadya123@gmail.com",
+    "password": "scrypt:32768:8:1$MI4NF9K8IOJvvL2y$8cfc60e455b18f1c4792be436b59e701afab38f57efebe5d7f021064ead696274ab9998c77929956d618bd08dee147255f88199e4a24115626e5cd2566c36940"
+  },
+  "thanu123@gmail.com": {
+    "name": "thanu",
+    "email": "thanu123@gmail.com",
+    "password": "scrypt:32768:8:1$Ff53PeLXpaifxzJc$d02976898dafdf1b685ac6783607b50c5cc403bf74edeac67c89e2a7f5d74e90abb35e300feb580eeb063f4bb5095facf7ec50fd620148ee134e3ed537f33e00"
+  },
+  "vaani123@gmail.com": {
+    "name": "vaani",
+    "email": "vaani123@gmail.com",
+    "password": "scrypt:32768:8:1$lxV43jFH6ntcEiAb$00a537967b98315be8c5a91cd634c44502edf2977778e0f7ad2ec2bb02a853c466c87cb3a23731d669ac048121f96c96a38983d544a41808c3e201a85a50759d"
+  },
+  "ana123@gmail.com": {
+    "name": "ana",
+    "email": "ana123@gmail.com",
+    "password": "scrypt:32768:8:1$BxnwFchaNyh20pZM$eeed54009b4f35b48c9c6c128cbd761dc63578b01d5ee8095ef236a851774acf2fb50132d5ae695a4212c358ec1e51854b2a44aa96fffa98b32dee7b68f88e3f"
+  },
+  "harini123@gmail.com": {
+    "name": "harini",
+    "email": "harini123@gmail.com",
+    "password": "scrypt:32768:8:1$OdkvoE0UpLZBWXNN$3fe9cc5d9ddc964840fed8fffe904124cbfd3e1653cfa8f133bbf5612307b3a1417007c87144bc379d73809e56f6dd4c811049df99771d42faa88d077d29c3d3"
+  },
+  "aadya123@gamil.com": {
+    "name": "aadya",
+    "email": "aadya123@gamil.com",
+    "password": "scrypt:32768:8:1$0ieHXuTUCQHQL7aH$9201c0b21af6cc84b6b1901b243e16d922a9aa085380b29c33a4be15883417c7d592ccbde4363dc10a258de44a15296d52f1c4506d7640c0ce7a0158c742b1cb"
+  },
+  "aarya123@gmail.com": {
+    "name": "aarya",
+    "email": "aarya123@gmail.com",
+    "password": "scrypt:32768:8:1$ct9pkuiB7Kgo9JkO$252666327a193115d94a012c15096bf61ee67f68710944694e43dd9a16d74b57f5e0ce754009ba9d43f565a0cb4c600c041c672bdcf6cf0a4420ca3292aa2b97"
+  },
+  "anju123@gmail.com": {
+    "name": "anju",
+    "email": "anju123@gmail.com",
+    "password": "scrypt:32768:8:1$8AkugSF8QjIB8NfJ$b3b74e2ad53e210ea76324f0eb620cc027f4f7cdf54aba6d96737bd58a392c69c5fdd1090e2a3ea01fb90fe3f23a8727753b7a42470fa0461e6a43d1252dfbf1"
+  },
+  "rammu123@gmil.com": {
+    "name": "rammu",
+    "email": "rammu123@gmil.com",
+    "password": "scrypt:32768:8:1$SdVl8Wpg0z7SVDrR$43a64cba43817a78cdf01a3c7d28762e9ad3c27881a3735f31c52fe5bb6da56cd883805ad9706c77ede27144467932cfec1fb9fb29ce5765bbee841835fef93f"
+  },
+  "sanju123@gmail.com": {
+    "name": "sanju",
+    "email": "sanju123@gmail.com",
+    "password": "scrypt:32768:8:1$hjfkZq6Z0lzxFByH$3aa79e0345b6fbee1220bd69e1a3cf83182497156fa0bf6cb991c4662a836354d1191367f3adfa3344fec4e3687f6ff1ed52e2334ab5c1d6c8429afef05a3c9e"
+  },
+  "anu123@gmail.com": {
+    "name": "anu",
+    "email": "anu123@gmail.com",
+    "password": "scrypt:32768:8:1$xMliCvPHq2yATMOC$15b9e0f5146728b1fa1f36db57fe96e7715375d4e4ea877b143996e2ea0343ff7b4dbe192ef14b179b65ba6154782ae6dfa4f16a9aff2dc8fd93fb508d94be3f"
+  },
+  "murthy123@gmail.com": {
+    "name": "murthy",
+    "email": "murthy123@gmail.com",
+    "password": "scrypt:32768:8:1$gA4KnooRIi9MDRQU$703c629802918a2421cffec504b963d41de2c8fa3f18564709ba57c624e406b77e149bb4a3c2c2fcc308d8d9fb8b5dcf9b62469b6395af7087bb6f74f1676056"
+  },
+  "sowj123@gmail.com": {
+    "name": "sowj",
+    "email": "sowj123@gmail.com",
+    "password": "scrypt:32768:8:1$uTgz4WDYoPd4G3y7$cbc6bd590aa34f7a7958893ca393e80daec816d545037484c3b1ff06cfbc6b9e1f73d0c033aad9211f37288d28b077cae78493cbeb0d09705ea180757351f09d"
+  },
+  "prajju123@gmail.com": {
+    "name": "prajju",
+    "email": "prajju123@gmail.com",
+    "password": "scrypt:32768:8:1$smur0R4wqFN2Qbyu$35599026a9ccc399e732713189da2716e8493b134de6c4b909360d4987ab1d51c3379c9fce33145da08cf3060457bff86eec31d7a04e56ea0f0c537f8383a466"
+  },
+  "arna123@gmail.com": {
+    "name": "arna",
+    "email": "arna123@gmail.com",
+    "password": "scrypt:32768:8:1$oDI0yDzsji7dFmPE$f573a8b382a6e38629f336b8ff937ffbcd3858f3d86e2bb003cba5a07947d2b42c95e38e772ef08a6d7c09ec7c0b29fc93d2e68165ae36745c01b823dd24f0c3"
+  },
+  "aditi123@gmail.com": {
+    "name": "aditi",
+    "email": "aditi123@gmail.com",
+    "password": "scrypt:32768:8:1$4ZAAw7JQp0yqtxdN$8087aca8ab3d0dc7881aff275179efed80ffdbb7c4098fb564688944ed784b2ae2dd72935dffcc907f14460813819d3611055808a7ace872239cc9543302a893"
+  },
+  "jashika123@gmail.com": {
+    "name": "jashika",
+    "email": "jashika123@gmail.com",
+    "password": "scrypt:32768:8:1$onJWFUmuaozIsIhT$1452dd5145fa2611020a88f46be510d9b0b29ac303622dcc8a448573302698660f0a1b91cf4c08d907fe7406d7c9530cb9587873c0e3fb63de77cd41c58f239e"
+  }
+}
